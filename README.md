@@ -1,0 +1,2 @@
+# TechAufgabe
+dotnet run --urls "https://localhost:7096"
